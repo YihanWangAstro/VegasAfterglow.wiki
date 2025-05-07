@@ -1,4 +1,4 @@
 ## VegasAfterglow
 
 * [Home](Home)
-* [Documentation Site](https://yihanwangastro.github.io/VegasAfterglow/docs/)
+* [Documentation Site](https://yihanwangastro.github.io/Afterglow/docs/)
