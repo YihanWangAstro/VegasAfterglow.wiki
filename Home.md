@@ -2,19 +2,20 @@
 
 Welcome to the VegasAfterglow documentation wiki.
 
+## Documentation
+
+The complete documentation is published to GitHub Pages. Please visit:
+
+**[Full Documentation Site](https://yihanwangastro.github.io/VegasAfterglow/docs/)**
+
 ## Quick Links
 
-- [API Reference](cpp_api)
-- [Python API Reference](python_api)
-- [Installation Guide](installation)
-- [Quick Start Guide](quickstart)
-- [Examples](examples)
-- [Contributing Guide](contributing)
-
-## Documentation Structure
-
-The documentation is built automatically from the main repository and deployed here.
-For the most complete and up-to-date documentation, please refer to the links above.
+* [C++ API Reference](https://yihanwangastro.github.io/VegasAfterglow/docs/cpp_api.html)
+* [Python API Reference](https://yihanwangastro.github.io/VegasAfterglow/docs/python_api.html)
+* [Installation Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/installation.html)
+* [Quick Start Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/quickstart.html)
+* [Examples](https://yihanwangastro.github.io/VegasAfterglow/docs/examples.html)
+* [Contributing Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/contributing.html)
 
 ## Building Documentation Locally
 
