@@ -14,7 +14,7 @@ The complete documentation is published to GitHub Pages. Please visit:
 * [Python API Reference](https://yihanwangastro.github.io/VegasAfterglow/docs/python_api.html)
 * [Installation Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/installation.html)
 * [Quick Start Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/quickstart.html)
-* [Examples](https://yihanwangastro.github.io/VegasAfterglow/docs/examples.html)
+* [Examples](https://yihanwangastro.github.io/VegasAfterglow/docs/examples/index.html)
 * [Contributing Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/contributing.html)
 
 ## Building Documentation Locally
