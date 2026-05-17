@@ -1,22 +1,21 @@
 # VegasAfterglow Documentation
 
-Welcome to the VegasAfterglow documentation wiki.
+The full documentation is hosted on Read the Docs:
 
-## Documentation
-
-The complete documentation is published to GitHub Pages. Please visit:
-
-**[Full Documentation Site](https://yihanwangastro.github.io/VegasAfterglow/docs/)**
+**[https://vegasafterglow.readthedocs.io/](https://vegasafterglow.readthedocs.io/)**
 
 ## Quick Links
 
-* [C++ API Reference](https://yihanwangastro.github.io/VegasAfterglow/docs/cpp_api.html)
-* [Python API Reference](https://yihanwangastro.github.io/VegasAfterglow/docs/python_api.html)
-* [Installation Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/installation.html)
-* [Quick Start Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/quickstart.html)
-* [Examples](https://yihanwangastro.github.io/VegasAfterglow/docs/examples/index.html)
-* [Contributing Guide](https://yihanwangastro.github.io/VegasAfterglow/docs/contributing.html)
+* [Installation Guide](https://vegasafterglow.readthedocs.io/en/latest/installation.html)
+* [Quick Start Guide](https://vegasafterglow.readthedocs.io/en/latest/quickstart.html)
+* [Python API Reference](https://vegasafterglow.readthedocs.io/en/latest/python_api.html)
+* [C++ API Reference](https://vegasafterglow.readthedocs.io/en/latest/cpp_api.html)
+* [Examples](https://vegasafterglow.readthedocs.io/en/latest/examples/index.html)
+* [Contributing Guide](https://vegasafterglow.readthedocs.io/en/latest/contributing.html)
+
+Each tagged release has its own URL under ``/en/v<version>/``; the
+version dropdown in the sidebar lists all available releases.
 
 ## Building Documentation Locally
 
-To build the documentation locally, please refer to the [docs/README.md](https://github.com/YihanWangAstro/VegasAfterglow/blob/main/docs/README.md) file in the main repository.
+See [docs/README.md](https://github.com/YihanWangAstro/VegasAfterglow/blob/main/docs/README.md).
